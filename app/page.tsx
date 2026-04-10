@@ -269,7 +269,7 @@ export default function Home() {
                   <input
                     id="name"
                     type="text"
-                    placeholder="Jane Doe"
+                    placeholder="Name"
                     required
                   />
                 </div>
@@ -278,7 +278,7 @@ export default function Home() {
                   <input
                     id="email"
                     type="email"
-                    placeholder="jane@example.com"
+                    placeholder="name@example.com"
                     required
                   />
                 </div>
